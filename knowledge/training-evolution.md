@@ -2758,3 +2758,13 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Data source:** Strava API
 - **Activity baseline:** 1 activities in last 7 days, 24 in 90-day window.
 - **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
+
+
+---
+
+## Cycle auto — 2026-11-29
+
+- **Sync at:** 2026-11-29T00:09:42Z
+- **Data source:** Strava API
+- **Activity baseline:** 1 activities in last 7 days, 23 in 90-day window.
+- **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
