@@ -2788,3 +2788,16 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Data source:** Strava API
 - **Activity baseline:** 1 activities in last 7 days, 23 in 90-day window.
 - **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
+
+---
+
+## Cycle 86 — 2026-12-01 (20-day run gap · 7-day gym gap · December)
+
+- **Run gap:** 20 days since last run (Nov 11, 5.0 km / HR 174). Extending from the 14-day gap logged in Cycle 85.
+- **Gym gap:** 7 days since last weights (Nov 24). First gym gap noted since the post-season weights rhythm established in October.
+- **4-week adherence:** 4/20 (20%) — critically low. 1 session in last 7 days, 4 in last 28.
+- **ACWR:** 1.26 (safe band ✓) — driven entirely by weights load; run ACWR effectively 0.00.
+- **Run volume 28d:** 5.0 km (single Nov 11 run). Chronic base eroding into December.
+- **Foot:** 0/10. No injury flare.
+- **Race target:** None active. Post-season continues.
+- **Flag:** Entering December with no run in 20 days and no race target — if training restart intended, next run should be strict easy effort (HR ≤155 / pace ≥7:00/km). ACWR will spike on near-zero base.
