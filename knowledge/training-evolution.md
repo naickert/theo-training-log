@@ -2801,3 +2801,13 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Foot:** 0/10. No injury flare.
 - **Race target:** None active. Post-season continues.
 - **Flag:** Entering December with no run in 20 days and no race target — if training restart intended, next run should be strict easy effort (HR ≤155 / pace ≥7:00/km). ACWR will spike on near-zero base.
+
+
+---
+
+## Cycle auto — 2026-12-02
+
+- **Sync at:** 2026-12-02T00:11:05Z
+- **Data source:** Strava API
+- **Activity baseline:** 1 activities in last 7 days, 24 in 90-day window.
+- **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
