@@ -2811,3 +2811,14 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Data source:** Strava API
 - **Activity baseline:** 1 activities in last 7 days, 24 in 90-day window.
 - **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
+
+## Cycle 87 — 2026-12-02 (plan updated · Cycle 86 gym-gap correction)
+
+- **Correction:** Cycle 86 (Dec 1 00:09 UTC) flagged a 7-day gym gap. Fresh Dec 2 sync revealed Dec 1 weights (1:46:14 / HR 118) uploaded after that build ran — gym streak intact. Weights: Nov 10 ✓ · Nov 12 ✓ · Nov 24 ✓ · **Dec 1 ✓**.
+- **Run gap:** 21 days (last run Nov 11, 5.03 km / HR 174 / 5:56/km). No runs in last 7 days.
+- **Plan update:** `updated:` bumped to 2026-12-02; Dec 2 status note appended to Post-Season section. Obsidian local mirror needs manual sync.
+- **ACWR:** Run 0.00 (acute empty); overall safe given weights load.
+- **4-week adherence:** 5/20 sessions (1 run + 4 weights). Foot 0/10.
+- **Race target:** None active. No plan revision needed beyond status note.
+
+---
