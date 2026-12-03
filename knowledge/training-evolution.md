@@ -2832,3 +2832,13 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Data source:** Strava API
 - **Activity baseline:** 2 activities in last 7 days, 25 in 90-day window.
 - **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
+
+## Cycle 88 — 2026-12-03 (ACWR spike · training resumption)
+
+- **ACWR spike: 1.59** ⚠️ — above the 1.5 injury-risk threshold. Driven by Dec 1 weights (106 min / HR 118) — unusually long session on a low-chronic-load base. Not PF-relevant (no running load), but flag for monitoring. Run-only ACWR = 0.00.
+- **Training resumed** after 8-day inactivity gap (noted in Cycle 87): Dec 1 weights (1:46 / HR 118) + Dec 2 walk (5.01 km / HR 79). Positive sign — two consecutive days of activity.
+- **Run gap: 22 days** (last run Nov 11, 5.03 km / HR 174). Still no runs — chronic run base near-zero (5 km in last 28 days).
+- **4-week adherence: 6/20 (30%)** — improved from 20% (Cycle 86) but remains low.
+- **Foot: 0/10.** No flare despite Dec 1 extended weights.
+- **Race target:** None active. No plan revision needed.
+- **Next step:** First run back should be strict easy effort (HR ≤155 / pace ≥7:00/km) on a rested day. ACWR will spike further on first run from near-zero run base — keep it short (3–4 km max).
