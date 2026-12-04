@@ -2842,3 +2842,13 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Foot: 0/10.** No flare despite Dec 1 extended weights.
 - **Race target:** None active. No plan revision needed.
 - **Next step:** First run back should be strict easy effort (HR ≤155 / pace ≥7:00/km) on a rested day. ACWR will spike further on first run from near-zero run base — keep it short (3–4 km max).
+
+
+---
+
+## Cycle auto — 2026-12-04
+
+- **Sync at:** 2026-12-04T00:09:30Z
+- **Data source:** Strava API
+- **Activity baseline:** 2 activities in last 7 days, 25 in 90-day window.
+- **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
