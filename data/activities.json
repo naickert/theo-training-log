@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026-12-04_morning-run_54-07",
+    "strava_id": 21227119201,
+    "date": "2026-12-04",
+    "day_of_week": "Fri",
+    "sport": "Run",
+    "category": "run",
+    "title": "Morning Run",
+    "duration_sec": 3247,
+    "duration_display": "54:07",
+    "distance_km": 5.01,
+    "elevation_m": 32,
+    "relative_effort": 14,
+    "avg_hr": 107,
+    "max_hr": 156,
+    "synced_at": "2026-12-05T00:09:27Z",
+    "pace_per_km": "10:47"
+  },
+  {
+    "id": "2026-12-03_morning-weight-training_1-59-10",
+    "strava_id": 21227119126,
+    "date": "2026-12-03",
+    "day_of_week": "Thu",
+    "sport": "WeightTraining",
+    "category": "weights",
+    "title": "Morning Weight Training",
+    "duration_sec": 7150,
+    "duration_display": "1:59:10",
+    "distance_km": 0.0,
+    "elevation_m": 0,
+    "relative_effort": 87,
+    "avg_hr": 119,
+    "max_hr": 179,
+    "synced_at": "2026-12-05T00:09:27Z"
+  },
+  {
     "id": "2026-12-02_morning-walk_1-02-12",
     "strava_id": 21197927003,
     "date": "2026-12-02",
@@ -14,7 +49,7 @@
     "relative_effort": 7,
     "avg_hr": 79,
     "max_hr": 102,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "12:25"
   },
   {
@@ -32,7 +67,7 @@
     "relative_effort": 58,
     "avg_hr": 118,
     "max_hr": 183,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-11-24_morning-weight-training_1-01-41",
@@ -49,7 +84,7 @@
     "relative_effort": 38,
     "avg_hr": 122,
     "max_hr": 173,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-11-12_morning-weight-training_53-22",
@@ -66,7 +101,7 @@
     "relative_effort": 44,
     "avg_hr": 129,
     "max_hr": 167,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-11-11_morning-run_29-53",
@@ -83,7 +118,7 @@
     "relative_effort": 129,
     "avg_hr": 174,
     "max_hr": 191,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "5:56"
   },
   {
@@ -101,7 +136,7 @@
     "relative_effort": 68,
     "avg_hr": 135,
     "max_hr": 179,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-10-31_morning-run_29-21",
@@ -118,7 +153,7 @@
     "relative_effort": 113,
     "avg_hr": 163,
     "max_hr": 180,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "5:50"
   },
   {
@@ -136,7 +171,7 @@
     "relative_effort": 31,
     "avg_hr": 118,
     "max_hr": 160,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-10-27_morning-weight-training_40-11",
@@ -153,7 +188,7 @@
     "relative_effort": 29,
     "avg_hr": 126,
     "max_hr": 156,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-10-26_morning-run_31-31",
@@ -170,7 +205,7 @@
     "relative_effort": 131,
     "avg_hr": 171,
     "max_hr": 188,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "6:16"
   },
   {
@@ -188,7 +223,7 @@
     "relative_effort": 124,
     "avg_hr": 163,
     "max_hr": 186,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "6:49"
   },
   {
@@ -206,7 +241,7 @@
     "relative_effort": 18,
     "avg_hr": 113,
     "max_hr": 167,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-10-07_morning-walk_27-00",
@@ -223,7 +258,7 @@
     "relative_effort": 6,
     "avg_hr": 110,
     "max_hr": 124,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "13:01"
   },
   {
@@ -241,7 +276,7 @@
     "relative_effort": 79,
     "avg_hr": 136,
     "max_hr": 180,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-10-03_morning-run_29-59",
@@ -258,7 +293,7 @@
     "relative_effort": 131,
     "avg_hr": 174,
     "max_hr": 198,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "5:58"
   },
   {
@@ -276,7 +311,7 @@
     "relative_effort": 33,
     "avg_hr": 127,
     "max_hr": 163,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-09-23_morning-walk_1-09-44",
@@ -293,7 +328,7 @@
     "relative_effort": 18,
     "avg_hr": 116,
     "max_hr": 135,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "12:17"
   },
   {
@@ -311,7 +346,7 @@
     "relative_effort": 76,
     "avg_hr": 135,
     "max_hr": 181,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-09-21_morning-run_32-08",
@@ -328,7 +363,7 @@
     "relative_effort": 109,
     "avg_hr": 163,
     "max_hr": 187,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "6:24"
   },
   {
@@ -346,7 +381,7 @@
     "relative_effort": 38,
     "avg_hr": 123,
     "max_hr": 171,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-09-16_morning-walk_56-15",
@@ -363,7 +398,7 @@
     "relative_effort": 8,
     "avg_hr": 87,
     "max_hr": 135,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "11:06"
   },
   {
@@ -381,7 +416,7 @@
     "relative_effort": 33,
     "avg_hr": 131,
     "max_hr": 176,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-09-14_morning-walk_31-56",
@@ -398,7 +433,7 @@
     "relative_effort": 4,
     "avg_hr": 88,
     "max_hr": 104,
-    "synced_at": "2026-12-04T00:09:30Z",
+    "synced_at": "2026-12-05T00:09:27Z",
     "pace_per_km": "12:21"
   },
   {
@@ -416,7 +451,7 @@
     "relative_effort": 42,
     "avg_hr": 125,
     "max_hr": 166,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   },
   {
     "id": "2026-09-08_morning-weight-training_49-30",
@@ -433,6 +468,6 @@
     "relative_effort": 51,
     "avg_hr": 131,
     "max_hr": 185,
-    "synced_at": "2026-12-04T00:09:30Z"
+    "synced_at": "2026-12-05T00:09:27Z"
   }
 ]
