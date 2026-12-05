@@ -2862,3 +2862,12 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Data source:** Strava API
 - **Activity baseline:** 4 activities in last 7 days, 27 in 90-day window.
 - **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
+
+## Cycle 89 — 2026-12-05 (HR ceiling breakthrough · training resumption)
+
+- **Milestone — Dec 4 run: HR 107 / pace 10:47/km** ✅ — **First run in the entire recorded season (Phase 5 + all post-season) to comply with the HR ≤155 / pace ≥7:00/km easy-run protocol.** All 15+ prior runs in this period breached the ceiling (163–174 avg HR). Walk-pace accepted — HR 107 is correct for a restart after 23-day run gap.
+- **Run ACWR: 1.99** ⚠️ — mathematically in injury-risk zone (zero acute base), but actual exertion minimal (relative effort 14, HR 107). Keep 2–3 days between runs until ACWR recovers to <1.3.
+- **Last 7 days: 4 sessions** (Dec 1 weights 1:59 / Dec 2 walk / Dec 3 weights 1:46 / Dec 4 run) — best weekly adherence in post-season. Gym sessions showing commitment (two ~2hr weights blocks in one week).
+- **4-week adherence: 8/20 (40%)** — improved from 20% low; last 7-day momentum positive.
+- **Foot: 0/10.** No race target active. Next: second easy run in 2–3 days (HR ≤155), then identify race target to anchor a new plan.
+
