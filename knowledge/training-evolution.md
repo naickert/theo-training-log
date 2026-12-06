@@ -2871,3 +2871,13 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **4-week adherence: 8/20 (40%)** — improved from 20% low; last 7-day momentum positive.
 - **Foot: 0/10.** No race target active. Next: second easy run in 2–3 days (HR ≤155), then identify race target to anchor a new plan.
 
+
+
+---
+
+## Cycle auto — 2026-12-06
+
+- **Sync at:** 2026-12-06T00:09:17Z
+- **Data source:** Strava API
+- **Activity baseline:** 4 activities in last 7 days, 27 in 90-day window.
+- **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
