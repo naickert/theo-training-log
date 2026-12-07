@@ -284,3 +284,13 @@ Superseded training plans, kept for context. Each entry: dates of validity, what
 - **Plan changes (`plans/training-plan.md`, `updated:` → 2026-11-25):** Post-Season block updated with Nov 25 status: run ACWR 0.00, 7/20 (35%) 28-day adherence, restart guidance.
 - **Current status:** 1 session last 7d (Nov 24 weights 1:01:41 / HR 122); 7 sessions last 28d (2 runs 10 km · 5 weights). Run ACWR 0.00. Foot 0/10. No active race target.
 - **Note:** Obsidian local mirror of the plan needs manual sync (cloud session cannot reach it).
+
+---
+
+## Cycle 87 — 2026-12-07 (first HR-compliant run · training rhythm restored)
+
+- **Trigger (e) — post-season section stale:** Plan's last status entry was Dec 2; Dec 1–4 activities not reflected; Dec 4 run is a notable milestone.
+- **Notable change:** Dec 4 Morning Run 5.0 km / 54:07 / avg HR **107** / max HR 156 / 10:47/km — **first post-season run with avg HR under ≤155 ceiling** (all 6 previous post-season runs breached it). Pace genuinely easy. 23-day run gap ended. Dec 1 Weights ✓ · Dec 2 Walk ✓ · Dec 3 Weights ✓ also logged. Run ACWR ~2.0 ⚠️ (mathematically expected spike on near-zero base — same pattern Oct 27).
+- **Plan changes (`plans/training-plan.md`, `updated:` → 2026-12-07):** Post-Season block updated with Dec 7 status: Dec 1–4 activity log, HR-compliant run milestone, ACWR spike warning, restart guidance.
+- **Current status:** 4 sessions last 7 days (3 weights/walk + 1 run); ~8/20 (40%) 28-day adherence. Run ACWR ~2.0 ⚠️. Foot 0/10. No active race target.
+- **Note:** Obsidian local mirror of the plan needs manual sync (cloud session cannot reach it).
