@@ -2911,3 +2911,12 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Data source:** Strava API
 - **Activity baseline:** 5 activities in last 7 days, 28 in 90-day window.
 - **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
+
+## Cycle 90 — 2026-12-09 (walk HR flag · run window overdue)
+
+- **Dec 7 walk flag:** Morning Walk 5.01 km / 40:26 / avg HR 126 / **max HR 168** ⚠️ — unexpectedly high max HR for a walk (avg normal at 126, but 168 spike warrants monitoring; could be HR strap artefact, brief hill effort, or cardiac response — log any recurrence).
+- **Dec 8 weights:** Short session (33:27 / HR 131) vs recent 90–120 min blocks — lighter day, appropriate.
+- **Run window:** 5 days since Dec 4 HR-compliant run (HR 107 / pace 10:47/km). Recommended gap was 2–3 days — window to next easy run is **overdue today (Dec 9)**. Keep HR ≤155 / pace ≥7:00/km.
+- **Run ACWR ~2.0** ⚠️ — mathematically spike but exertion was minimal (relative effort 14). Second easy run will begin normalising the ratio.
+- **5 sessions last 7 days** — best weekly rhythm in post-season. Gym consistency strong (2x ~90–120 min weights).
+- **No active race target. Foot 0/10.** Consider identifying next race target to anchor a structured plan.
