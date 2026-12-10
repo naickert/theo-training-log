@@ -2920,3 +2920,13 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Run ACWR ~2.0** ⚠️ — mathematically spike but exertion was minimal (relative effort 14). Second easy run will begin normalising the ratio.
 - **5 sessions last 7 days** — best weekly rhythm in post-season. Gym consistency strong (2x ~90–120 min weights).
 - **No active race target. Foot 0/10.** Consider identifying next race target to anchor a structured plan.
+
+
+---
+
+## Cycle auto — 2026-12-10
+
+- **Sync at:** 2026-12-10T00:10:03Z
+- **Data source:** Strava API
+- **Activity baseline:** 4 activities in last 7 days, 27 in 90-day window.
+- **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
