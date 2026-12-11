@@ -2940,3 +2940,11 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Data source:** Strava API
 - **Activity baseline:** 3 activities in last 7 days, 27 in 90-day window.
 - **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
+
+## Cycle 91 — 2026-12-11 (Dec 4 run aged out · ACWR back to 0 · run restart overdue)
+
+- **Dec 4 HR-compliant run aged out** — first post-season HR-compliant run (HR 107 / pace 10:47/km) has now been 7 days without follow-up. ACWR dropped from ~2.0 (Dec 9) back to **0.00** (detraining) as the acute window reset. Chronic base 1.25 km/wk and eroding.
+- **7-day run gap (Dec 4 → Dec 11)** — the "run overdue" flag raised in Cycle 90 (Dec 9) went unheeded. Pattern persists: single promising run, then extended gap. Next run will spike ACWR disproportionately again from zero acute base.
+- **Post-season maintenance only:** Dec 7 walk + Dec 8 weights (short, 33 min) are the only recent sessions. 2 sessions last 7d; 7/20 (35%) 28d adherence.
+- **Recommendation:** Restart easy running now — strict HR ≤155 / pace ≥7:00/km. The Dec 4 run proved this is achievable. Allow 2–3 days between runs until ACWR stabilises above 0.5. Set a race target to anchor structure.
+- **No race target. Foot 0/10.**
