@@ -2948,3 +2948,13 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Post-season maintenance only:** Dec 7 walk + Dec 8 weights (short, 33 min) are the only recent sessions. 2 sessions last 7d; 7/20 (35%) 28d adherence.
 - **Recommendation:** Restart easy running now — strict HR ≤155 / pace ≥7:00/km. The Dec 4 run proved this is achievable. Allow 2–3 days between runs until ACWR stabilises above 0.5. Set a race target to anchor structure.
 - **No race target. Foot 0/10.**
+
+
+---
+
+## Cycle auto — 2026-12-12
+
+- **Sync at:** 2026-12-12T00:09:13Z
+- **Data source:** Strava API
+- **Activity baseline:** 2 activities in last 7 days, 27 in 90-day window.
+- **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
