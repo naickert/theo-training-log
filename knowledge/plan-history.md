@@ -294,3 +294,11 @@ Superseded training plans, kept for context. Each entry: dates of validity, what
 - **Plan changes (`plans/training-plan.md`, `updated:` → 2026-12-07):** Post-Season block updated with Dec 7 status: Dec 1–4 activity log, HR-compliant run milestone, ACWR spike warning, restart guidance.
 - **Current status:** 4 sessions last 7 days (3 weights/walk + 1 run); ~8/20 (40%) 28-day adherence. Run ACWR ~2.0 ⚠️. Foot 0/10. No active race target.
 - **Note:** Obsidian local mirror of the plan needs manual sync (cloud session cannot reach it).
+
+## Cycle 92 — 2026-12-13 (9-day run gap · ACWR 0.00 again · plan status update)
+
+- **Trigger (d)/(e) — post-season section stale:** Plan's last status entry was Dec 7; Dec 8 weights + Dec 13 current-state not reflected.
+- **Notable change:** Dec 4 HR-compliant run (HR 107) has now been 9 days without follow-up — ACWR dropped back to 0.00. Dec 8 Weights 33:27 / HR 131 ✓ (lighter session) is the only new activity since Dec 7.
+- **Plan changes (`plans/training-plan.md`, `updated:` → 2026-12-13):** Post-Season block updated with Dec 8 weights and Dec 13 status: run ACWR 0.00, overall ACWR ~1.04 (safe band), 5-day activity gap, 7/20 (35%) 28-day adherence, run-restart overdue.
+- **Current status:** 2 sessions last 7 days (Dec 7 walk, Dec 8 weights); 7 sessions last 28d (35% adherence). Run ACWR 0.00. Foot 0/10. No active race target.
+- **Note:** Obsidian local mirror of the plan needs manual sync (cloud session cannot reach it).
