@@ -2968,3 +2968,10 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Data source:** Strava API
 - **Activity baseline:** 2 activities in last 7 days, 27 in 90-day window.
 - **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
+
+## Cycle 92 — 2026-12-13 (plan updated · run gap 9d · no race target)
+
+- **Plan revision:** Post-season section updated (updated: → 2026-12-13). Added Dec 8 weights and Dec 13 status note. Cycle 92 appended to plan-history.md.
+- **9-day run gap** (last run Dec 4 HR 107 — the first HR-compliant run of post-season). Dec 8 weights 33:27 / HR 131 ✓ is the last activity. 5-day inactivity since then.
+- **Run ACWR 0.00** — Dec 4 run now outside 7-day window. Acute window empty. Overall ACWR ~1.04 ✅ (safe band). 7/20 (35%) 28d adherence.
+- **Foot 0/10. No active race target.** Run restart recommended (strict HR ≤155). Consider Q1 2027 race to anchor structure.
