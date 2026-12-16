@@ -3002,3 +3002,13 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **Overall ACWR 0.32** ⚠️ — well below safe-band floor (0.8); Dec 7 walk aged out of 7-day acute window. Run ACWR 0.00 (last run Dec 4, 11 days ago).
 - **4-week adherence: 7/20 (35%)** — training rhythm has stalled post Dec-8.
 - **Foot 0/10. No active race target.** Dec 4 HR 107 run remains the only HR-compliant post-season run. Run restart now genuinely overdue — strict HR ≤155 / pace ≥7:00/km. Setting a Q1 2027 race target recommended to re-anchor structure.
+
+
+---
+
+## Cycle auto — 2026-12-16
+
+- **Sync at:** 2026-12-16T00:09:23Z
+- **Data source:** Strava API
+- **Activity baseline:** 0 activities in last 7 days, 24 in 90-day window.
+- **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
