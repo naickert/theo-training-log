@@ -3019,3 +3019,13 @@ The self-improvement log. Each daily dashboard run appends an entry here. Future
 - **8-day inactivity gap** — last session Dec 8 weights; 12-day run gap (last run Dec 4). Chronic base eroding (7 sessions / 35% adherence / 5 km run vol last 28d).
 - **Foot 0/10.** Dec 4 run remains only HR-compliant run (avg HR 107). No new activities in this sync cycle.
 - **Q1 2027 race target recommended** to re-anchor structure. Run restart: HR ≤155 / pace ≥7:00/km, 2–3 days between sessions.
+
+
+---
+
+## Cycle auto — 2026-12-17
+
+- **Sync at:** 2026-12-17T00:09:15Z
+- **Data source:** Strava API
+- **Activity baseline:** 0 activities in last 7 days, 23 in 90-day window.
+- **Notes:** Auto-cycle (resilient build · on-demand data worker). Manual /my-training review cycles are logged separately.
