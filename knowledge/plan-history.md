@@ -324,3 +324,10 @@ Superseded training plans, kept for context. Each entry: dates of validity, what
 - **Plan changes (`updated:` → 2026-12-26):** Post-Season block gets Dec 26 status: ACWR 0.00, 18-day inactivity, 22-day run gap, restart guidance, Q1 2027 race-target recommendation.
 - **Current status:** 0 sessions last 7d; adherence falling. Foot 0/10. No active race target.
 - **Note:** Obsidian local mirror of the plan needs manual sync (cloud session cannot reach it).
+
+## 2026-12-31 — Post-season status update: 23-day inactivity
+
+- **Trigger (e) — stale:** Dec 26 note outdated; still no Strava activity since Dec 8.
+- **Plan changes (`updated:` → 2026-12-31):** Post-Season block gets Dec 31 status: ACWR 0.00, 23-day inactivity, 27-day run gap, restart guidance.
+- **Current status:** 0 sessions last 7d. Foot 0/10. No active race target.
+- **Note:** Obsidian local mirror of the plan needs manual sync (cloud session cannot reach it).
